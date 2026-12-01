@@ -2,8 +2,6 @@
 
 **Breaking Self-Attention Failure: Rethinking Query Initialization for Infrared Small Target Detection**
 
-> **Release status:** This repository currently contains documentation only. Source code is being prepared for public release.
-
 ## Overview
 
 Infrared small targets often occupy only a few pixels. In a DETR encoder, interactions with the surrounding background can dilute the features of these targets, making them less likely to be selected as initial object queries. SEF-DETR uses local Fourier evidence to guide encoder refinement and query selection.
