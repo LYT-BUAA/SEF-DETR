@@ -1,0 +1,37 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+build/
+dist/
+
+# Machine-local files
+.DS_Store
+.idea/
+.vscode/
+
+# Local data, experiment outputs, and checkpoints
+# Keep datasets/ available for dataset-loading source code.
+/data/
+/data_local/
+/dataset/
+/datasets_local/
+/checkpoints/
+/weights/
+/output/
+/outputs/
+/runs/
+/wandb/
+/logs/
+*.log
+*.pth
+*.pt
+*.ckpt
+*.safetensors
